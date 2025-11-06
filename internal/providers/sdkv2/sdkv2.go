@@ -147,6 +147,7 @@ func DatabricksProvider(opts ...SdkV2ProviderOption) *schema.Provider {
 		"databricks_notebook":                             workspace.DataSourceNotebook().ToResource(),
 		"databricks_notebook_paths":                       workspace.DataSourceNotebookPaths().ToResource(),
 		"databricks_pipelines":                            pipelines.DataSourcePipelines().ToResource(),
+		"databricks_workspace_file_paths":                 workspace.DataSourceWorkspaceFilePaths().ToResource(),
 		"databricks_schema":                               catalog.DataSourceSchema().ToResource(),
 		"databricks_schemas":                              catalog.DataSourceSchemas().ToResource(),
 		"databricks_service_principal":                    scim.DataSourceServicePrincipal().ToResource(),
